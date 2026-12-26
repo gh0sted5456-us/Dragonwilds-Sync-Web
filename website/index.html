@@ -2,63 +2,78 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#0b0d0f">
-  <meta name="description" content="Dragonwilds Sync keeps RuneScape: Dragonwilds worlds, clients, servers, and mods together in one launcher.">
-  <title>Dragonwilds Sync</title>
-  <link rel="icon" href="assets/application-icon.png">
-  <link rel="stylesheet" href="site-overhaul.css?v=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0e11">
+  <meta name="description" content="Learn to set up Dragonwilds: Sync, manage mods and saves, host a server and investigate a crash. Step-by-step help with launcher screenshots.">
+  <title>Dragonwilds: Sync · Launcher help</title>
+  <link rel="icon" href="assets/guide/sync.svg">
+  <link rel="stylesheet" href="site-overhaul.css?v=2">
+  <link rel="stylesheet" href="guide.css">
+  <script defer src="site-overhaul.js?v=1"></script>
+  <script defer src="guide.js"></script>
 </head>
-<body><a class="skip-link" href="#main-content">Skip to content</a>
+<body class="guide">
+<a class="skip-link" href="#main-content">Skip to content</a>
 <header class="site-header">
   <div class="shell header-inner">
-    <a class="brand" href="index.html"><img src="assets/application-icon.png" alt=""><span>Dragonwilds <em>Sync</em></span></a>
+    <a class="brand" href="index.html"><img src="assets/guide/sync.svg" alt=""><span>Dragonwilds: <em>Sync</em></span></a>
     <button class="nav-toggle" type="button" data-nav-toggle aria-controls="primary-nav" aria-expanded="false">Menu</button>
     <nav class="nav" data-nav id="primary-nav" aria-label="Primary navigation">
-      <a href="index.html" aria-current="page">Home</a>
-      <a href="downloads.html">Download</a>
-      <a href="runeschema.html">RuneSchema</a>
-      <a href="changelog.html">Changelog</a>
-      <a href="docs.html">Docs</a>
-      <a class="github" href="https://github.com/gh0sted5456-us/Dragonwilds-Sync">GitHub ↗</a>
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="downloads.html">Download</a>
+        <a href="runeschema.html">RuneSchema</a>
+        <a href="changelog.html">Changelog</a>
+        <a href="docs.html">Guides</a>
+        <a class="github" href="https://github.com/gh0sted5456-us/Dragonwilds-Sync">GitHub ↗</a>
     </nav>
   </div>
 </header>
 <main id="main-content">
-  <section class="hero">
-    <div class="shell">
-      <div>
-        <div class="kicker"><span class="kicker-dot"></span> Community-built Dragonwilds toolkit</div>
-        <h1>Your worlds. Your mods. <span>One launcher.</span></h1>
-        <p class="lede">Dragonwilds Sync keeps local play, co-op, dedicated servers, client synchronization, and mod management together without making you babysit a pile of separate tools.</p>
-        <div class="actions">
-          <a class="button primary" href="downloads.html">Download Dragonwilds Sync ↓</a>
-          <a class="button" href="docs.html">Read the docs →</a>
+  <section class="intro">
+    <div class="shell feature">
+      <div class="welcome">
+        <div class="eyeline">Launcher guide · 0.2.0 experimental</div>
+        <h1>Dragonwilds: <em>Sync</em></h1>
+        <p>Set up your game, manage mods and saves, or get a server running with friends.</p>
+        <div class="entry">
+          <a class="button primary" href="docs.html#start">Get started <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a>
+          <a class="button" href="docs.html">Browse guides</a>
+        </div>
+        <small>Using an earlier release? <a href="docs.html#reference">Open the original guides</a></small>
+      </div>
+      <div class="showcase" role="region" aria-label="Launcher screenshots">
+        <figure><a class="enlarge" href="assets/guide/mods.webp" aria-label="Enlarge screenshot of Mod Browser results with provider badges, dependencies and Files controls"><img loading="eager" src="assets/guide/mods.webp" alt="Mod Browser results with provider badges, dependencies and Files controls"><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m-6 0 6-6M4 14v6h6m0-6-6 6"/></svg></span></a><figcaption><a href="docs.html#mods">Mod Browser ↗</a></figcaption></figure>
+        <figure hidden><a class="enlarge" href="assets/guide/saves.webp" aria-label="Enlarge screenshot of Example saves with named Game Pass WGS characters and worlds"><img loading="lazy" src="assets/guide/saves.webp" alt="Example saves with named Game Pass WGS characters and worlds"><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m-6 0 6-6M4 14v6h6m0-6-6 6"/></svg></span></a><figcaption><a href="docs.html#saves">Saves &amp; Worlds ↗</a></figcaption></figure>
+        <figure hidden><a class="enlarge" href="assets/guide/diagnostic.webp" aria-label="Enlarge screenshot of Sample Unreal serialization failure with expected and actual byte counts"><img loading="lazy" src="assets/guide/diagnostic.webp" alt="Sample Unreal serialization failure with expected and actual byte counts"><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m-6 0 6-6M4 14v6h6m0-6-6 6"/></svg></span></a><figcaption><a href="docs.html#crashes">Help Center ↗</a></figcaption></figure>
+        <figure hidden><a class="enlarge" href="assets/guide/host.webp" aria-label="Enlarge screenshot of Host with Find profiles, Link folder, Install server and the LAN server panel"><img loading="lazy" src="assets/guide/host.webp" alt="Host with Find profiles, Link folder, Install server and the LAN server panel"><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m-6 0 6-6M4 14v6h6m0-6-6 6"/></svg></span></a><figcaption><a href="docs.html#host">Host ↗</a></figcaption></figure>
+        <div class="gallery-tools" hidden>
+          <span aria-live="polite" id="position">1 / 4</span>
+          <button aria-label="Previous screenshot" data-step="-1"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>
+          <button aria-label="Next screenshot" data-step="1"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button>
         </div>
       </div>
     </div>
   </section>
-  <section class="section">
-    <div class="shell">
-      <div class="section-head"><div><div class="kicker">What it does</div><h2>Three jobs. Kept simple.</h2></div><p>For solo players, co-op groups, and dedicated server hosts.</p></div>
-      <div class="grid-3">
-        <article class="card"><span class="num">01</span><h3>Play</h3><p>Keep Singleplayer, Co-op, Connected, and Dedicated World profiles organized and ready to launch.</p></article>
-        <article class="card"><span class="num">02</span><h3>Sync</h3><p>Keep the right runtime and mod set aligned between a World and the players connecting to it.</p></article>
-        <article class="card"><span class="num">03</span><h3>Host</h3><p>Run dedicated servers, backups, remote administration, and headless workflows from the same World model.</p></article>
-      </div>
+  <section class="shell tasks">
+    <div class="taskhead"><h2>What do you need help with?</h2><a href="docs.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0Zm-2 5 6 6"/></svg> Search guides</a></div>
+    <div class="tiles">
+      <a href="docs.html#mods"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 8l10 5 10-5-10-5Zm-10 9 10 5 10-5M2 16l10 5 10-5"/></svg><div><h3>Install a mod</h3><p>Find a file or use an archive.</p></div><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a>
+      <a href="docs.html#loaders"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6v4h4l3-3a6 6 0 0 1-7 8L7 22l-4-4 7-7a6 6 0 0 1 8-8z"/></svg><div><h3>Check your loaders</h3><p>Set up UE4SS and RuneSchema.</p></div><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a>
+      <a href="docs.html#saves"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h13l4 4v12H4zM8 4v6h8V4M8 20v-6h9v6"/></svg><div><h3>Manage saves</h3><p>Find a character or recover progress.</p></div><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a>
+      <a href="docs.html#host"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v6H3zM3 14h18v6H3zM7 7h1M7 17h1"/></svg><div><h3>Host a server</h3><p>Link a folder or start a new install.</p></div><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a>
+      <a href="docs.html#keys"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M15 13a6 6 0 1 0-4-4l-8 8v4h4v-3h3zM16 7h1"/></svg><div><h3>Connect mod sources</h3><p>Set up Nexus or CurseForge.</p></div><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a>
+      <a href="docs.html#crashes"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg><div><h3>Diagnose a crash</h3><p>Inspect a report or a shared ZIP.</p></div><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a>
     </div>
-  </section>
-  <section class="section">
-    <div class="shell">
-
-      <article class="card"><span class="label">For mod authors</span><h3>RuneSchema</h3><p>Author deterministic data-driven Dragonwilds mods, runtime items, player rules, recipes, spawns, and more.</p><a class="card-link" href="runeschema.html">Explore RuneSchema →</a></article>
-    </div>
-  </section>
-  <section class="section">
-    <div class="shell callout"><div><h2>A community passion project</h2><p>Built independently for the Dragonwilds community. Help improve it by reporting issues, sharing feedback, or contributing on GitHub.</p></div><a class="button" href="https://github.com/gh0sted5456-us/Dragonwilds-Sync/issues">Contribute feedback ↗</a></div>
+    <div class="help-note"><div><h2>Getting a second opinion</h2><p>Start with local crash analysis. You can prepare a ZIP for your own AI agent or review files before sending them to OpenAI.</p></div><a href="docs.html#ai">Compare review options →</a></div>
   </section>
 </main>
-<footer class="site-footer"><div class="shell footer-inner"><div><strong>Dragonwilds Sync</strong><br>Independent community toolkit for RuneScape: Dragonwilds.</div><div class="footer-links"><a href="downloads.html">Download</a><a href="runeschema.html">RuneSchema</a><a href="changelog.html">Changelog</a><a href="docs.html">Docs</a></div><p class="legal">Dragonwilds Sync is an independent community project and is not affiliated with, endorsed by, or sponsored by Jagex Ltd.</p></div></footer>
-<script src="site-overhaul.js?v=1"></script>
+<footer class="site-footer">
+  <div class="shell footer-inner">
+    <strong>Dragonwilds: Sync</strong>
+    <div class="footer-links"><a href="downloads.html">Published releases</a><a href="https://github.com/gh0sted5456-us/Dragonwilds-Sync/tree/exp/tauri-v2-sync">Experimental source ↗</a><a href="https://github.com/gh0sted5456-us/Dragonwilds-Sync/issues">Report an issue ↗</a></div>
+    <p class="legal">Independent community project for RuneScape: Dragonwilds. Unaffiliated with Jagex Ltd. These guides show the experimental launcher. Published releases may differ.</p>
+  </div>
+</footer>
+<dialog class="lightbox" aria-label="Enlarged screenshot"><form method="dialog"><button type="submit" aria-label="Close screenshot">Close ×</button></form><img alt=""></dialog>
 </body>
 </html>

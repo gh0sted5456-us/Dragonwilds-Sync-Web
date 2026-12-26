@@ -2,7 +2,7 @@ name: Deploy Dragonwilds Sync website
 
 on:
   push:
-    branches: [main]
+    branches: [main, docs/launcher-help]
     paths:
       - 'website/**'
       - 'scripts/**'
@@ -45,79 +45,7 @@ jobs:
         uses: actions/configure-pages@v5
 
       - name: Assemble static site
-        shell: bash
-        run: |
-          set -euo pipefail
-          rm -rf _site
-          mkdir -p _site/assets/placards _site/assets/platforms
-
-          cp -R website/. _site/
-          cp -R help _site/help
-          cp -R renderer/assets/help _site/assets/help
-          cp -R renderer/assets/navigation _site/assets/navigation
-          cp -R renderer/assets/rsdw-toolkit _site/assets/rsdw-toolkit
-          cp renderer/assets/application-icon.png _site/assets/application-icon.png
-          cp renderer/assets/singleplayer-banner.png _site/assets/hero-banner.png
-          cp renderer/assets/world-selection-background.png _site/assets/world-selection-background.png
-          cp resources/world-builder-presets.json _site/assets/world-builder-presets.json
-          cp resources/platform-registry.json _site/assets/platform-registry.json
-          cp -R renderer/assets/flags _site/assets/flags
-          cp -R renderer/assets/platforms/. _site/assets/platforms/
-
-          printf '%s\n' '{"available":false,"appid":"4019830","branch":"public","buildid":"","source":"Website static fallback"}' > _site/assets/server-build.json
-
-          # Exact baked placard artwork from the application repository.
-          curl --fail --silent --show-error --location --retry 3 -H 'Accept: application/vnd.github.raw+json' -H 'Authorization: Bearer ${{ github.token }}' 'https://api.github.com/repos/gh0sted5456-us/Dragonwilds-Sync/git/blobs/498243def697d1832e5ef76b16d0f481c3e971a9' -o _site/assets/placards/1.png
-          curl --fail --silent --show-error --location --retry 3 -H 'Accept: application/vnd.github.raw+json' -H 'Authorization: Bearer ${{ github.token }}' 'https://api.github.com/repos/gh0sted5456-us/Dragonwilds-Sync/git/blobs/e9b14c092045c501b2c5337956460699c04bd6d5' -o _site/assets/placards/2.png
-          curl --fail --silent --show-error --location --retry 3 -H 'Accept: application/vnd.github.raw+json' -H 'Authorization: Bearer ${{ github.token }}' 'https://api.github.com/repos/gh0sted5456-us/Dragonwilds-Sync/git/blobs/5a515286435834c673f532c2ae1db012cc22bd1d' -o _site/assets/placards/3.png
-          curl --fail --silent --show-error --location --retry 3 -H 'Accept: application/vnd.github.raw+json' -H 'Authorization: Bearer ${{ github.token }}' 'https://api.github.com/repos/gh0sted5456-us/Dragonwilds-Sync/git/blobs/63743edf52312e65c75d36826d2fc159ab861870' -o _site/assets/placards/4.png
-
-          # Keep the public Dragonwilds Sync release record sourced from the app repository.
-          curl --fail --silent --show-error --location --retry 3 \
-            'https://raw.githubusercontent.com/gh0sted5456-us/Dragonwilds-Sync/main/docs/changelog.json' \
-            -o /tmp/dragonwilds-sync-changelog.json
-          python3 - <<'PY'
-          import json
-          from pathlib import Path
-
-          source = json.loads(Path('/tmp/dragonwilds-sync-changelog.json').read_text(encoding='utf-8'))
-          releases = source.get('releases') or []
-          if not releases:
-              raise SystemExit('Application changelog has no release records')
-          release = releases[0]
-          public = {
-              'schema': 'dragonwilds-sync-release/v1',
-              'version': release.get('version', ''),
-              'title': release.get('title', 'V3'),
-              'date': release.get('date', ''),
-              'status': release.get('status', ''),
-              'source': 'https://github.com/gh0sted5456-us/Dragonwilds-Sync/blob/main/docs/changelog.json',
-              'summary': release.get('summary', ''),
-              'highlights': release.get('highlights') or [],
-          }
-          Path('_site/assets/release-changelog.json').write_text(json.dumps(public, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
-          PY
-
-          # Legacy/deep pages still use the original shared bundles.
-          printf '\n\n/* App placard parity layer */\n' >> _site/styles.css
-          cat website/placards.css >> _site/styles.css
-          printf '\n\n/* Interactive placard Rules / Mods details */\n' >> _site/styles.css
-          cat website/placard-detail-popovers.css >> _site/styles.css
-          printf '\n\n/* Placard icon + motion enhancements */\n' >> _site/styles.css
-          cat website/placard-enhancements.css >> _site/styles.css
-          printf '\n\n/* World Builder */\n' >> _site/styles.css
-          cat website/home-demo.css >> _site/styles.css
-
-          printf '\n\n/* App placard parity layer */\n' >> _site/script.js
-          cat website/placards.js >> _site/script.js
-          printf '\n\n/* Placard icon enhancements */\n' >> _site/script.js
-          cat website/placard-enhancements.js >> _site/script.js
-          printf '\n\n/* Canonical baked platform assets */\n' >> _site/script.js
-          cat website/platform-assets.js >> _site/script.js
-          printf '\n\n/* Steam dedicated-server build decoration */\n' >> _site/script.js
-          cat website/server-build.js >> _site/script.js
-
-          touch _site/.nojekyll
+        run: python3 scripts/assemble-site.py
 
       - name: Validate website
         shell: bash

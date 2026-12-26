@@ -2,37 +2,284 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#0b0d0f">
-  <meta name="description" content="Documentation hub for Dragonwilds Sync, servers, modding, RuneSchema, and testing.">
-  <title>Docs | Dragonwilds Sync</title>
-  <link rel="icon" href="assets/application-icon.png">
-  <link rel="stylesheet" href="site-overhaul.css?v=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0e11">
+  <meta name="description" content="Learn to set up Dragonwilds: Sync, manage mods and saves, host a server and investigate a crash. Step-by-step help with launcher screenshots.">
+  <title>Launcher guides · Dragonwilds: Sync</title>
+  <link rel="icon" href="assets/guide/sync.svg">
+  <link rel="stylesheet" href="site-overhaul.css?v=2">
+  <link rel="stylesheet" href="guide.css">
+  <script defer src="site-overhaul.js?v=1"></script>
+  <script defer src="guide.js"></script>
 </head>
-<body><a class="skip-link" href="#main-content">Skip to content</a>
-<header class="site-header"><div class="shell header-inner"><a class="brand" href="index.html"><img src="assets/application-icon.png" alt=""><span>Dragonwilds <em>Sync</em></span></a><button class="nav-toggle" type="button" data-nav-toggle aria-controls="primary-nav" aria-expanded="false">Menu</button><nav class="nav" data-nav id="primary-nav" aria-label="Primary navigation"><a href="index.html">Home</a><a href="downloads.html">Download</a><a href="runeschema.html">RuneSchema</a><a href="changelog.html">Changelog</a><a href="docs.html" aria-current="page">Docs</a><a class="github" href="https://github.com/gh0sted5456-us/Dragonwilds-Sync">GitHub ↗</a></nav></div></header>
+<body class="guide">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="index.html"><img src="assets/guide/sync.svg" alt=""><span>Dragonwilds: <em>Sync</em></span></a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-controls="primary-nav" aria-expanded="false">Menu</button>
+    <nav class="nav" data-nav id="primary-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="downloads.html">Download</a>
+        <a href="runeschema.html">RuneSchema</a>
+        <a href="changelog.html">Changelog</a>
+        <a href="docs.html" aria-current="page">Guides</a>
+        <a class="github" href="https://github.com/gh0sted5456-us/Dragonwilds-Sync">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
 <main id="main-content">
-  <section class="page-hero"><div class="shell"><div class="kicker">Documentation</div><h1>Find the guide.<br><span>Get the job done.</span></h1><p class="lede">Set up a game, run a server, or author a mod. Choose the guide for your next step.</p></div></section>
-  <section class="section"><div class="shell"><div class="section-head"><div><div class="kicker">Start here</div><h2>Players &amp; hosts</h2></div><p>Install the launcher, connect to a World, or configure a dedicated host.</p></div><div class="docs-grid">
-    <article class="card"><span class="label">Install</span><h3>Setup instructions</h3><p>Initial application setup, paths, and guided configuration.</p><a class="card-link" href="setup.html">Open setup →</a></article>
-    <article class="card"><span class="label">Servers</span><h3>Public &amp; dedicated servers</h3><p>Server discovery and hosting-facing information.</p><a class="card-link" href="servers.html">Open servers →</a></article>
-    <article class="card"><span class="label">Support</span><h3>Help</h3><p>Troubleshooting and user-facing help material.</p><a class="card-link" href="helpy.html">Open help →</a></article>
-    <article class="card"><h3>Networking &amp; ports</h3><p>Required ports, firewalls, NAT, and connection troubleshooting.</p><a class="card-link" href="setup.html#networking">Configure networking →</a></article><article class="card"><h3>Dedicated servers</h3><p>Configure a host and move to headless operation.</p><a class="card-link" href="setup.html#server">Set up a server →</a></article>
-  </div></div></section>
-  <section class="section"><div class="shell"><div class="section-head"><div><div class="kicker">Build mods</div><h2>Authors</h2></div><p>Package mods, declare metadata, and build RuneSchema content.</p></div><div class="docs-grid">
-    <article class="card"><span class="label">Overview</span><h3>Modding hub</h3><p>The general entry point for Dragonwilds Sync's mod-author workflows.</p><a class="card-link" href="modding.html">Open modding hub →</a></article>
-    <article class="card"><span class="label">Distribution</span><h3>Mod packaging</h3><p>Package layout, supported payloads, and distribution guidance.</p><a class="card-link" href="mod-packaging.html">Open packaging →</a></article>
-    <article class="card"><span class="label">Runtime</span><h3>RuneSchema</h3><p>Runtime installation, compatibility, feature reference, and practical JSON examples.</p><a class="card-link" href="runeschema-authoring.html">Open author guide →</a></article>
-    <article class="card"><span class="label">Metadata</span><h3>Author metadata</h3><p>ID.txt and supporting author metadata guidance remain available as deep documentation.</p><a class="card-link" href="mod-packaging.html#id-file">Open author guide →</a></article>
-  </div></div></section>
-  <section class="section"><div class="shell"><div class="section-head"><div><div class="kicker">Advanced</div><h2>Reference &amp; testing</h2></div><p>Architecture, experimental workflows, and testing references.</p></div><div class="grid-3">
-    <article class="card"><h3>World Builder</h3><p>World-oriented configuration and builder tooling.</p><a class="card-link" href="world-builder.html">Open World Builder →</a></article>
-    <article class="card"><h3>Technical architecture</h3><p>Runtime boundaries, application contracts, and engineering reference.</p><a class="card-link" href="tech.html">Open technical docs →</a></article><article class="card"><h3>Launcher preview (internal)</h3><p>Interface and workflow preview material.</p><a class="card-link" href="launcher-preview.html">Open preview →</a></article>
-    <article class="card"><h3>Testing</h3><p>Tester-facing notes and verification material.</p><a class="card-link" href="testers.html">Open tester docs →</a></article>
-  </div></div></section>
-  <section class="section"><div class="shell callout"><div><h2>Looking for release notes?</h2><p>Dragonwilds Sync release history and the full RuneSchema 0.6.0 → 0.6.1E experimental record now have a dedicated destination.</p></div><a class="button" href="changelog.html">Open changelog →</a></div></section>
+  <div class="guide-banner">
+    <div class="shell">
+      <div class="eyeline">Experimental launcher · 0.2.0</div>
+      <h1>Launcher guides</h1>
+      <a href="#reference">Older launcher &amp; author references ↓</a>
+    </div>
+  </div>
+  <div class="shell manual">
+    <aside aria-label="Guide topics">
+      <label class="finder"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0Zm-2 5 6 6"/></svg><input type="search" placeholder="Search guides" aria-label="Search guides"></label>
+      <p id="matches" role="status"></p>
+      <div class="topics" tabindex="0" aria-label="Scroll through all 14 guides" role="region">
+        <section>
+          <h2>First launch</h2>
+          <a href="#start">Set up your launcher</a>
+          <a href="#folder">Find your game folder</a>
+          <a href="#keys">Connect Nexus &amp; CurseForge</a>
+          <a href="#loaders">Check UE4SS &amp; RuneSchema</a>
+        </section>
+        <section>
+          <h2>Play &amp; create</h2>
+          <a href="#mods">Find and install mods</a>
+          <a href="#profiles">Manage profiles &amp; load order</a>
+          <a href="#saves">Find saves &amp; build a character</a>
+          <a href="#bridge">Game integration &amp; captures</a>
+          <a href="#author">Package a mod</a>
+        </section>
+        <section>
+          <h2>Multiplayer</h2>
+          <a href="#host">Set up a dedicated server</a>
+          <a href="#join">Join a host &amp; sync mods</a>
+        </section>
+        <section>
+          <h2>Troubleshooting</h2>
+          <a href="#crashes">Read a crash report</a>
+          <a href="#ai">Prepare a ZIP for an AI agent</a>
+          <a href="#openai">Send a review to OpenAI</a>
+        </section>
+      </div>
+      <p class="topic-count">14 guides · Scroll for more ↓</p>
+    </aside>
+    <div class="steps">
+      <article id="start" tabindex="-1">
+        <div class="chapter">First launch <span>/</span> 01</div>
+        <h2>Set up your launcher</h2>
+        <p>Choose the store you actually launch the game from. Sync keeps each store’s installation and loader files separate.</p>
+        <a class="enlarge" href="assets/guide/start.webp" aria-label="Enlarge screenshot of Storefront selection with Steam and Game Pass detected"><img loading="lazy" src="assets/guide/start.webp" alt="Storefront selection with Steam and Game Pass detected"><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m-6 0 6-6M4 14v6h6m0-6-6 6"/></svg></span></a>
+        <ol>
+          <li>Open Sync and press Enter at the splash screen. Select Steam, Epic Games or Game Pass. A detected store has an installation Sync can see.</li>
+          <li>Choose <strong>Continue</strong>. Confirm the folder for this store. If it looks wrong, use <strong>Browse</strong> or <strong>Scan again</strong>.</li>
+          <li>Continue through Mod sources and Mod loaders. Both steps are optional. Finish setup and check the store and profile in the title bar before launching.</li>
+        </ol>
+        <p class="hint">Skipped setup? Open <strong>Settings → Game setup → Run setup</strong> to go through it again.</p>
+        <div class="turn"><a href="#folder">Find your game folder →</a></div>
+      </article>
+      <article id="folder" tabindex="-1">
+        <div class="chapter">First launch <span>/</span> 02</div>
+        <h2>Find your game folder</h2>
+        <p>If the wrong store is active, a good installation can appear to be missing.</p>
+        <a class="enlarge" href="assets/guide/folder.webp" aria-label="Enlarge screenshot of Game Pass installation detected on the game folder step"><img loading="lazy" src="assets/guide/folder.webp" alt="Game Pass installation detected on the game folder step"><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m-6 0 6-6M4 14v6h6m0-6-6 6"/></svg></span></a>
+        <ol>
+          <li>Switch stores in the top bar. Open <strong>Settings → Game setup</strong> and choose <strong>Find installations</strong>.</li>
+          <li>If detection misses your copy, use <strong>Browse</strong> and pick the game installation. Leave the path empty to return to automatic detection.</li>
+          <li>During guided setup, confirm the selected path with <strong>Use this folder</strong>. Game Pass uses WinGDK. Steam and Epic use Win64.</li>
+        </ol>
+        <p class="hint">Select the installed game folder. Your saves, archive downloads and dedicated server live elsewhere.</p>
+        <div class="turn"><a href="#start">← Set up your launcher</a><a href="#keys">Connect Nexus &amp; CurseForge →</a></div>
+      </article>
+      <article id="keys" tabindex="-1">
+        <div class="chapter">First launch <span>/</span> 03</div>
+        <h2>Connect Nexus &amp; CurseForge</h2>
+        <p>You can start with no keys. Each service has a separate connection and a different download flow.</p>
+        <a class="enlarge" href="assets/guide/keys.webp" aria-label="Enlarge screenshot of Mod sources settings with separate personal key setup buttons"><img loading="lazy" src="assets/guide/keys.webp" alt="Mod sources settings with separate personal key setup buttons"><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m-6 0 6-6M4 14v6h6m0-6-6 6"/></svg></span></a>
+        <ol>
+          <li>Open <strong>Settings → Mod sources</strong> and choose <strong>Set up key</strong> beside the provider. Use the link in that guide to open the provider’s key page.</li>
+          <li>For Nexus Mods, generate a personal API key in your account. For CurseForge, sign in to the API console and follow its access instructions. Return to the same provider in Sync to enter your key.</li>
+          <li>Open <strong>Mod Browser</strong>. Without a CurseForge key, use the in-app browser. For Nexus links, check the <strong>nxm://</strong> registration if downloads open in the wrong manager.</li>
+        </ol>
+        <p class="hint">Keep keys out of screenshots and support messages. An OpenAI key is only used for optional crash review.</p>
+        <div class="turn"><a href="#folder">← Find your game folder</a><a href="#loaders">Check UE4SS &amp; RuneSchema →</a></div>
+      </article>
+      <article id="loaders" tabindex="-1">
+        <div class="chapter">First launch <span>/</span> 04</div>
+        <h2>Check UE4SS &amp; RuneSchema</h2>
+        <p>UE4SS loads native and Lua mods. RuneSchema supports data mods. Install the components your mods require.</p>
+        <a class="enlarge" href="assets/guide/loaders.webp" aria-label="Enlarge screenshot of Game Pass loader detection showing installed versions and Check updates buttons"><img loading="lazy" src="assets/guide/loaders.webp" alt="Game Pass loader detection showing installed versions and Check updates buttons"><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m-6 0 6-6M4 14v6h6m0-6-6 6"/></svg></span></a>
+        <ol>
+          <li>Close the game. In setup, confirm the storefront and folder, then continue to <strong>Mod loaders</strong>.</li>
+          <li>Check each row. If a loader is present, compare its version with your mod requirements before choosing <strong>Check updates</strong>. For a missing loader, open its install options.</li>
+          <li>Choose a client package for your store. If you already have a compatible archive, use <strong>Choose archive</strong>. Review the changes and finish setup.</li>
+        </ol>
+        <p class="hint">Keep Game Pass signatures with the WinGDK game. Do not copy them to a Steam or Epic installation.</p>
+        <div class="turn"><a href="#keys">← Connect Nexus &amp; CurseForge</a><a href="#mods">Find and install mods →</a></div>
+      </article>
+      <article id="mods" tabindex="-1">
+        <div class="chapter">Play &amp; create <span>/</span> 05</div>
+        <h2>Find and install mods</h2>
+        <p>Start in Mod Browser to search the catalog or use an archive you already have.</p>
+        <a class="enlarge" href="assets/guide/mods.webp" aria-label="Enlarge screenshot of Mod Browser results with provider badges, dependencies and Files controls"><img loading="lazy" src="assets/guide/mods.webp" alt="Mod Browser results with provider badges, dependencies and Files controls"><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m-6 0 6-6M4 14v6h6m0-6-6 6"/></svg></span></a>
+        <ol>
+          <li>Check the store and profile in the top bar. Search by name and use the provider badges or category filters to narrow results.</li>
+          <li>Open <strong>Details</strong> to check requirements, then <strong>Files</strong> to choose a compatible version. If the provider requires a manual download, use its in-app page.</li>
+          <li>Review the destination and installer choices. For a local ZIP, 7z or RAR, use <strong>Install archive</strong>. Check <strong>Profiles &amp; Mods</strong> before you deploy.</li>
+        </ol>
+        <p class="hint">A mod may require both loaders. If it fails to appear, <a href="#loaders">check their versions</a> and confirm the selected profile.</p>
+        <div class="turn"><a href="#loaders">← Check UE4SS &amp; RuneSchema</a><a href="#profiles">Manage profiles &amp; load order →</a></div>
+      </article>
+      <article id="profiles" tabindex="-1">
+        <div class="chapter">Play &amp; create <span>/</span> 06</div>
+        <h2>Manage profiles &amp; load order</h2>
+        <p>Choose whether Sync should deploy a profile or launch the files already in your game folder.</p>
+        <a class="enlarge" href="assets/guide/profiles.webp" aria-label="Enlarge screenshot of Profiles and Mods with an unmanaged game folder and loader-specific sections"><img loading="lazy" src="assets/guide/profiles.webp" alt="Profiles and Mods with an unmanaged game folder and loader-specific sections"><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m-6 0 6-6M4 14v6h6m0-6-6 6"/></svg></span></a>
+        <ol>
+          <li>For existing files, use <strong>Review folder</strong> to see what Sync detected. Use <strong>Launch as installed</strong> to run the current directory without deploying a profile.</li>
+          <li>For a managed setup, choose <strong>New profile</strong> or select a profile in the title bar. Stage your archives and enable the mods you want.</li>
+          <li>Arrange mods within their loader’s list. UE4SS and RuneSchema have separate orders. Right-click a mod for available actions, including <strong>Fingerprint</strong>. Choose <strong>Deploy</strong> before testing.</li>
+        </ol>
+        <p class="hint">Change one mod at a time when troubleshooting. A fingerprint can link a later crash to the package that supplied an asset.</p>
+        <div class="turn"><a href="#mods">← Find and install mods</a><a href="#saves">Find saves &amp; build a character →</a></div>
+      </article>
+      <article id="saves" tabindex="-1">
+        <div class="chapter">Play &amp; create <span>/</span> 07</div>
+        <h2>Find saves &amp; build a character</h2>
+        <p>Saves &amp; Worlds separates world files from characters. The example uses fictional names to show how current saves and backups appear.</p>
+        <a class="enlarge" href="assets/guide/saves.webp" aria-label="Enlarge screenshot of Example saves with named Game Pass WGS characters and worlds"><img loading="lazy" src="assets/guide/saves.webp" alt="Example saves with named Game Pass WGS characters and worlds"><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m-6 0 6-6M4 14v6h6m0-6-6 6"/></svg></span></a>
+        <ol>
+          <li>Close the game and let cloud sync finish. Choose <strong>Rescan Saves</strong>. For Game Pass WGS entries, compare the name, time and Current or Backup label.</li>
+          <li>Use <strong>Backups &amp; Rollback</strong> before making changes. For a new character, open <strong>Save Builder</strong> and select a healthy template. Add an older save only if you need to recover progress.</li>
+          <li>Choose the records, recipes and items to include. Review the final counts and export a separate character. Keep the original until the new character loads in game.</li>
+        </ol>
+        <p class="hint">Save Builder is experimental. For <strong>Clean Save</strong> and <strong>Clean World</strong>, check proposed removals carefully. A newer vanilla ID may be missing from the bundled index.</p>
+        <div class="turn"><a href="#profiles">← Manage profiles &amp; load order</a><a href="#bridge">Game integration &amp; captures →</a></div>
+      </article>
+      <article id="bridge" tabindex="-1">
+        <div class="chapter">Play &amp; create <span>/</span> 08</div>
+        <h2>Game integration &amp; captures</h2>
+        <p>Use the optional UE4SS companion to open launcher controls from the game.</p>
+        <a class="enlarge" href="assets/guide/bridge.webp" aria-label="Enlarge screenshot of Game Integration settings with a configurable key and bridge status"><img loading="lazy" src="assets/guide/bridge.webp" alt="Game Integration settings with a configurable key and bridge status"><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m-6 0 6-6M4 14v6h6m0-6-6 6"/></svg></span></a>
+        <ol>
+          <li>Choose the right storefront. Close the game and make sure UE4SS is installed for that store.</li>
+          <li>Open <strong>Settings → Game Integration</strong>. Pick an unused shortcut, enable the companion and launch the game. Return here to check the bridge status or disable the companion.</li>
+          <li>Set your media location under <strong>Captures &amp; sharing</strong>. Open <strong>Captures</strong> to review media, rename a clip, trim or mute video, or export a GIF.</li>
+        </ol>
+        <p class="hint">For a cloud folder, check who can access that folder before saving captures there.</p>
+        <div class="turn"><a href="#saves">← Find saves &amp; build a character</a><a href="#author">Package a mod →</a></div>
+      </article>
+      <article id="author" tabindex="-1">
+        <div class="chapter">Play &amp; create <span>/</span> 09</div>
+        <h2>Package a mod</h2>
+        <p>Use Mod Author to build an installer or describe what your mod writes to a save.</p>
+        <a class="enlarge" href="assets/guide/author.webp" aria-label="Enlarge screenshot of Mod Author showing the Save manifest workspace and file drop area"><img loading="lazy" src="assets/guide/author.webp" alt="Mod Author showing the Save manifest workspace and file drop area"><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m-6 0 6-6M4 14v6h6m0-6-6 6"/></svg></span></a>
+        <ol>
+          <li>Choose <strong>Save manifest</strong> and drop a mod folder or ZIP. Check the ID.txt information and the persistence IDs Sync found.</li>
+          <li>Compare the suggested records with what your mod actually writes. Exclude shared or vanilla records and review anything uncertain before including the manifest in your package.</li>
+          <li>For an installer on Windows, open <strong>FOMOD Builder</strong>. Add sources, configure the choices and export your package. Test each option on a separate profile.</li>
+        </ol>
+        <p class="hint">See the <a href="mod-packaging.html#id-file">ID.txt reference</a> and <a href="runeschema-authoring.html">RuneSchema author guide</a>.</p>
+        <div class="turn"><a href="#bridge">← Game integration &amp; captures</a><a href="#host">Set up a dedicated server →</a></div>
+      </article>
+      <article id="host" tabindex="-1">
+        <div class="chapter">Multiplayer <span>/</span> 10</div>
+        <h2>Set up a dedicated server</h2>
+        <p>Find an existing server first. A new install is only needed if you don’t already have the server files.</p>
+        <a class="enlarge" href="assets/guide/host.webp" aria-label="Enlarge screenshot of Host with Find profiles, Link folder, Install server and the LAN server panel"><img loading="lazy" src="assets/guide/host.webp" alt="Host with Find profiles, Link folder, Install server and the LAN server panel"><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m-6 0 6-6M4 14v6h6m0-6-6 6"/></svg></span></a>
+        <ol>
+          <li>Open <strong>Host</strong> and choose <strong>Find profiles</strong>. Use <strong>Link folder</strong> for an existing installation that Sync missed. For a fresh server, choose <strong>Install server</strong>.</li>
+          <li>Open the server profile. Check its folder, world, player limit, rules and installed mods. Back up the world before updating. Stop the server before running a SteamCMD update.</li>
+          <li>For an existing Settings Menu website, choose <strong>Scan LAN</strong> under Server panel, or enter the address supplied by the host and open the tab.</li>
+        </ol>
+        <p class="hint">For a remote PC, use the server’s LAN address. The address 127.0.0.1 always refers to the computer running your browser.</p>
+        <div class="turn"><a href="#author">← Package a mod</a><a href="#join">Join a host &amp; sync mods →</a></div>
+      </article>
+      <article id="join" tabindex="-1">
+        <div class="chapter">Multiplayer <span>/</span> 11</div>
+        <h2>Join a host &amp; sync mods</h2>
+        <p>Ask the host for their Sync address and password if one is required.</p>
+        <a class="enlarge" href="assets/guide/join.webp" aria-label="Enlarge screenshot of Join and Sync showing Scan LAN and the host address field"><img loading="lazy" src="assets/guide/join.webp" alt="Join and Sync showing Scan LAN and the host address field"><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m-6 0 6-6M4 14v6h6m0-6-6 6"/></svg></span></a>
+        <ol>
+          <li>Have the host start file sync. Choose <strong>Join &amp; Sync → Scan LAN</strong> on the same network. If discovery fails, enter the host’s IP and Sync port manually.</li>
+          <li>Enter the Sync password if prompted and choose <strong>Check Host</strong>. Review the profile and the files needed before accepting changes.</li>
+          <li>After sync finishes, check the synced profile and selected store. Launch the game and join the matching world.</li>
+        </ol>
+        <p class="hint">The game, file sync and Settings Menu may use different ports. Ask for the Sync port when checking a host.</p>
+        <div class="turn"><a href="#host">← Set up a dedicated server</a><a href="#crashes">Read a crash report →</a></div>
+      </article>
+      <article id="crashes" tabindex="-1">
+        <div class="chapter">Troubleshooting <span>/</span> 12</div>
+        <h2>Read a crash report</h2>
+        <p>Help Center starts with local analysis. You can also inspect another player’s crash ZIP without installing their mods.</p>
+        <a class="enlarge" href="assets/guide/diagnostic.webp" aria-label="Enlarge screenshot of Sample Unreal serialization failure with expected and actual byte counts"><img loading="lazy" src="assets/guide/diagnostic.webp" alt="Sample Unreal serialization failure with expected and actual byte counts"><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m-6 0 6-6M4 14v6h6m0-6-6 6"/></svg></span></a>
+        <ol>
+          <li>Keep Sync open while playing. In <strong>Help Center</strong>, select an incident under <strong>Crashes &amp; Dumps</strong> or <strong>Saved</strong>. To investigate a shared report, drop its original Sync ZIP onto Help Center or choose <strong>Inspect File</strong>.</li>
+          <li>Use <strong>Paste error</strong> for a copied Unreal message. In this example, Unreal expected 214 bytes but read 173. Look at the asset path and package information first.</li>
+          <li>Check the package owner against your mod fingerprints. Compare log timestamps with the crash. Test a compatible version or temporarily disable the suspected mod in a separate profile.</li>
+        </ol>
+        <p class="hint">A matching fingerprint identifies the source of an asset. It cannot prove what caused the crash. Normal loader startup lines alone are weak evidence.</p>
+        <div class="turn"><a href="#join">← Join a host &amp; sync mods</a><a href="#ai">Prepare a ZIP for an AI agent →</a></div>
+      </article>
+      <article id="ai" tabindex="-1">
+        <div class="chapter">Troubleshooting <span>/</span> 13</div>
+        <h2>Prepare a ZIP for an AI agent</h2>
+        <p>Keep the local results or ask your own assistant for a second opinion. No API key is needed to prepare a review.</p>
+        <a class="enlarge" href="assets/guide/ai.webp" aria-label="Enlarge screenshot of Optional AI review with Prepare ZIP selected, example notes and a log checkbox"><img loading="lazy" src="assets/guide/ai.webp" alt="Optional AI review with Prepare ZIP selected, example notes and a log checkbox"><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m-6 0 6-6M4 14v6h6m0-6-6 6"/></svg></span></a>
+        <ol>
+          <li>After analyzing a report, select <strong>AI review → Prepare ZIP</strong>. Describe what you did before the crash and anything you changed recently.</li>
+          <li>Choose whether to include available log excerpts. Select <strong>Review files</strong> and read each tab. Edit your notes or exclude logs if they contain private information.</li>
+          <li>Choose <strong>Copy prompt</strong> and <strong>Save review ZIP</strong>. Attach that ZIP to an agent that can read archives and paste the prompt. You decide whether to share it.</li>
+        </ol>
+        <p class="hint">This smaller ZIP contains text only. To send a report to another Sync user for local inspection, use the original crash bundle. It can include raw logs and memory dumps.</p>
+        <div class="turn"><a href="#crashes">← Read a crash report</a><a href="#openai">Send a review to OpenAI →</a></div>
+      </article>
+      <article id="openai" tabindex="-1">
+        <div class="chapter">Troubleshooting <span>/</span> 14</div>
+        <h2>Send a review to OpenAI</h2>
+        <p>Direct review is optional and billed through your own OpenAI API account. Local analysis continues to work without it.</p>
+        <a class="enlarge" href="assets/guide/preview.webp" aria-label="Enlarge screenshot of Send to AI showing key setup, text file preview and confirmation before upload"><img loading="lazy" src="assets/guide/preview.webp" alt="Send to AI showing key setup, text file preview and confirmation before upload"><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m-6 0 6-6M4 14v6h6m0-6-6 6"/></svg></span></a>
+        <ol>
+          <li>Open <strong>AI review → Send to AI</strong>. Use <strong>Create API key</strong> to open your OpenAI account. Return to the launcher and save the key in the device’s credential store.</li>
+          <li>Read every file in the preview. Common identifiers are filtered, but personal details may remain. Switch to <strong>Prepare ZIP</strong> or close the dialog if you prefer to keep the report local.</li>
+          <li>Confirm only after checking the contents and charges. Select <strong>Send to OpenAI</strong>. Compare the response with the local evidence before changing your installation. Use <strong>Remove saved key</strong> to disconnect.</li>
+        </ol>
+        <p class="hint">Sync uses Code Interpreter and requests temporary container deletion after the review. Provider retention rules can still apply. A timeout may still incur charges.</p>
+        <div class="turn"><a href="#ai">← Prepare a ZIP for an AI agent</a><a href="#reference">More resources →</a></div>
+      </article>
+    </div>
+  </div>
+  <section class="shell reference" id="reference">
+    <div class="eyeline">Reference library</div>
+    <h2>Older launcher &amp; author guides</h2>
+    <p>These pages cover earlier versions, community tools and mod formats. Menus and network defaults can differ from the experimental launcher.</p>
+    <div><a href="setup.html">Original setup ↗</a>
+<a href="helpy.html">Helpy field guide ↗</a>
+<a href="setup.html#networking">Network &amp; ports ↗</a>
+<a href="setup.html#server">Dedicated servers ↗</a>
+<a href="servers.html">Public directory ↗</a>
+<a href="world-builder.html">World Builder ↗</a>
+<a href="modding.html">Modding hub ↗</a>
+<a href="mod-packaging.html">Packaging guide ↗</a>
+<a href="mod-packaging.html#id-file">ID.txt reference ↗</a>
+<a href="runeschema-authoring.html">RuneSchema authoring ↗</a>
+<a href="tech.html">Technical reference ↗</a>
+<a href="testers.html">Testing guide ↗</a></div>
+  </section>
 </main>
-<footer class="site-footer"><div class="shell footer-inner"><div><strong>Documentation</strong><br>Player, server, and author material in one directory.</div><div class="footer-links"><a href="index.html">Home</a><a href="downloads.html">Download</a><a href="runeschema.html">RuneSchema</a><a href="changelog.html">Changelog</a></div><p class="legal">Dragonwilds Sync is an independent community project and is not affiliated with, endorsed by, or sponsored by Jagex Ltd.</p></div></footer>
-<script src="site-overhaul.js?v=1"></script>
+<footer class="site-footer">
+  <div class="shell footer-inner">
+    <strong>Dragonwilds: Sync</strong>
+    <div class="footer-links"><a href="downloads.html">Published releases</a><a href="https://github.com/gh0sted5456-us/Dragonwilds-Sync/tree/exp/tauri-v2-sync">Experimental source ↗</a><a href="https://github.com/gh0sted5456-us/Dragonwilds-Sync/issues">Report an issue ↗</a></div>
+    <p class="legal">Independent community project for RuneScape: Dragonwilds. Unaffiliated with Jagex Ltd. These guides show the experimental launcher. Published releases may differ.</p>
+  </div>
+</footer>
+<dialog class="lightbox" aria-label="Enlarged screenshot"><form method="dialog"><button type="submit" aria-label="Close screenshot">Close ×</button></form><img alt=""></dialog>
 </body>
 </html>

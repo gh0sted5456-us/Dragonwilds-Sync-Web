@@ -4,7 +4,7 @@
   "title": "V3",
   "date": "2026-08-28",
   "status": "stable",
-  "source": "https://github.com/gh0sted5456-us/Dragonwilds-Sync/blob/main/docs/changelog.json",
+  "source": "https://github.com/gh0sted5456-us/Dragonwilds-Sync-Web/blob/49b495c195b1f4d5e7ba48903f9adc01f7be7994/website/assets/release-changelog.json",
   "summary": "The complete Dragonwilds Sync V3 release: World profiles, authenticated synchronization, public discovery, server operations, runtime management, recovery, Linux hosting boundaries, persistent window settings, handheld presentation, and reliability hardening.",
   "highlights": [
     "World management — One launcher now manages Singleplayer, Co-Op, Connected, and Dedicated Worlds through durable profile-scoped state, save discovery, conversion, launch, and recovery workflows.",
