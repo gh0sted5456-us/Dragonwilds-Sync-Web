@@ -227,7 +227,7 @@
               <small class="demo-local-note">Save bytes remain local. Save World packages them directly into the .rsdwl; no upload request is made.</small>
             </div></div>
 
-            <div class="demo-builder-actions"><a class="button button-secondary" href="servers.html">Browse servers <span aria-hidden="true">→</span></a><button class="demo-reset" id="demo-reset" type="button">Reset</button><button class="button button-primary button-save-world" id="demo-save-world" type="button">Save World (.rsdwl) ↓</button></div>
+            <div class="demo-builder-actions"><a class="button button-secondary" href="docs.html#join">Join &amp; Sync guide <span aria-hidden="true">→</span></a><button class="demo-reset" id="demo-reset" type="button">Reset</button><button class="button button-primary button-save-world" id="demo-save-world" type="button">Save World (.rsdwl) ↓</button></div>
           </aside>
         </div>
       </div>`;

@@ -50,8 +50,10 @@ for path in (root / 'assets/downloads').glob('*.zip'):
         assert archive.testzip() is None, f'Corrupt archive: {path}'
         for name in archive.namelist():
             if name.endswith('.json'): json.loads(archive.read(name).decode('utf-8-sig'))
+for retired in ('servers.html', 'server-list.js', 'invite.html', 'world-invite.js', 'directory-source.json'):
+    assert not (root / retired).exists(), f'Retired file should not be published: {retired}'
 docs = pages[root / 'docs.html'].links
-for destination in ['setup.html', 'setup.html#networking', 'setup.html#server', 'servers.html', 'helpy.html', 'modding.html', 'mod-packaging.html', 'mod-packaging.html#id-file', 'runeschema-authoring.html', 'tech.html', 'world-builder.html', 'testers.html']:
+for destination in ['setup.html', 'setup.html#networking', 'setup.html#server', 'helpy.html', 'modding.html', 'mod-packaging.html', 'mod-packaging.html#id-file', 'runeschema-authoring.html', 'tech.html', 'world-builder.html', 'testers.html']:
     assert destination in docs, f'Docs missing {destination}'
 changelog = (root / 'changelog.html').read_text(encoding='utf-8-sig')
 for token in ['0.6.1E Experimental','0.6.0','mods.txt','$Patch','$Clone','$Create','$Append','$Replace','/assets','/raw','/recipes','/players/appearance','/spawns','/blueprints','FModel','JSON Schema','Okaetsu','Snorkles','Jonesing4Space','Testing status']:

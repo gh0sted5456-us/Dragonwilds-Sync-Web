@@ -61,7 +61,7 @@ jobs:
           done
 
           # Deep documentation remains published and reachable from Docs.
-          legacy_pages=(about.html experience.html setup.html world-builder.html launcher-preview.html tech.html testers.html helpy.html servers.html invite.html for-modders.html modding.html mod-packaging.html)
+          legacy_pages=(about.html experience.html setup.html world-builder.html launcher-preview.html tech.html testers.html helpy.html for-modders.html modding.html mod-packaging.html)
           for page in "${legacy_pages[@]}"; do
             test -s "_site/$page" || { echo "Missing documentation page: $page" >&2; exit 1; }
           done
@@ -96,23 +96,16 @@ jobs:
           node --check _site/downloads-flavor.js
           node --check _site/release-changelog.js
           node --check _site/runeschema-variant.js
-          node --check _site/server-list.js
-          node --check _site/world-invite.js
 
-          # Public-directory security boundaries remain unchanged.
-          test -s _site/servers.html
-          test -s _site/server-list.js
-          test -s _site/app-join-dialog.css
+          # Retired public server directory and legacy invite assets must not be deployed.
+          test ! -e _site/servers.html || { echo 'Retired servers.html must not be deployed' >&2; exit 1; }
+          test ! -e _site/server-list.js || { echo 'Retired server-list.js must not be deployed' >&2; exit 1; }
+          test ! -e _site/invite.html || { echo 'Retired invite.html must not be deployed' >&2; exit 1; }
+          test ! -e _site/world-invite.js || { echo 'Retired world-invite.js must not be deployed' >&2; exit 1; }
+          test ! -e _site/directory-source.json || { echo 'Retired directory-source.json must not be deployed' >&2; exit 1; }
           test ! -e _site/public-directory-view.js || { echo 'Public directory runtime must not be deployed' >&2; exit 1; }
           test ! -e _site/public-directory-fetch-fallback.js || { echo 'Public directory fallback must not be deployed' >&2; exit 1; }
           test ! -e _site/assets/public-worlds-fallback.json || { echo 'Public world snapshot must not be deployed' >&2; exit 1; }
-          grep -q 'signed-launcher-heartbeats-only' _site/directory-source.json
-          grep -q 'dragonwilds-sync-directory.dragonwilds.workers.dev/api/v1/worlds' _site/server-list.js
-          grep -q '/api/v1/invites' _site/server-list.js
-          grep -q 'dragonwilds-sync://join' _site/world-invite.js
-          grep -q 'dragonwilds-sync://join' _site/server-list.js
-          grep -q 'dialog.showModal()' _site/server-list.js
-          grep -q 'dialog.showModal()' _site/world-invite.js
 
           # Setup and reference assets still retain their technical contracts.
           grep -q 'UDP 8422' _site/setup.html

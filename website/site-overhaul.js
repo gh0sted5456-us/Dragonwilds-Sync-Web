@@ -20,10 +20,20 @@
     catch { return history; }
   };
   const matchers = {
+    'windows-installer': name => /\.exe$/i.test(name) && /setup|installer/i.test(name) && !/headless/i.test(name),
+    'windows-portable': name => /\.exe$/i.test(name) && !/headless|setup|installer/i.test(name),
     windows: name => /\.exe$/i.test(name) && !/headless|setup|installer/i.test(name),
     linux: name => /\.AppImage$/i.test(name) && !/headless/i.test(name),
     'windows-checksums': name => /windows/i.test(name) && /sha256|checksums?/i.test(name),
     'linux-checksums': name => /linux/i.test(name) && /sha256|checksums?/i.test(name)
+  };
+  const labels = {
+    'windows-installer': ['Download Windows Setup ↓', 'Find Windows Setup ↗'],
+    'windows-portable': ['Download Windows Portable ↓', 'Find Windows Portable ↗'],
+    windows: ['Download Windows Portable ↓', 'Find Windows release assets ↗'],
+    linux: ['Download Linux AppImage ↓', 'Find Linux release assets ↗'],
+    'windows-checksums': ['Download checksums', 'Check release assets for checksums'],
+    'linux-checksums': ['Download checksums', 'Check release assets for checksums']
   };
   async function hydrateRelease() {
     try {
@@ -35,11 +45,11 @@
       dates.forEach(node => { node.textContent = release.published_at && !isNaN(date) ? date.toLocaleDateString(undefined, {year:'numeric', month:'short', day:'numeric'}) : 'via GitHub'; });
       const assets = Array.isArray(release.assets) ? release.assets : [];
       links.forEach(link => {
-        const kind = link.dataset.syncDownload || 'windows';
+        const kind = link.dataset.syncDownload || 'windows-installer';
         const asset = assets.find(asset => matchers[kind]?.(String(asset.name)));
         link.href = trusted(asset?.browser_download_url || release.html_url);
-        if (asset && link.href !== history) link.textContent = kind.endsWith('checksums') ? 'Download checksums' : `Download ${kind === 'linux' ? 'Linux AppImage' : 'Windows portable'} ↓`;
-        else link.textContent = kind.endsWith('checksums') ? 'Check release assets for checksums' : `Find ${kind === 'linux' ? 'Linux' : 'Windows'} release assets ↗`;
+        const [foundLabel, missingLabel] = labels[kind] || ['Download release ↓', 'View release assets ↗'];
+        link.textContent = asset && link.href !== history ? foundLabel : missingLabel;
       });
     } catch { links.forEach(link => { link.href = history; }); }
   }

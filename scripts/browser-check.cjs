@@ -45,7 +45,7 @@ const fs = require('node:fs');
    await page.screenshot({path:`qa/${route}-${width}.png`,fullPage:true});
   }
  }
- for(const route of ['setup','mod-packaging','runeschema-authoring','servers','world-builder']){
+ for(const route of ['setup','mod-packaging','runeschema-authoring','world-builder']){
   await page.goto(`http://127.0.0.1:8765/${route}.html`);
   await page.screenshot({path:`qa/${route}-360.png`,fullPage:true});
  }

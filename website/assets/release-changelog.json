@@ -1,11 +1,12 @@
 {
   "schema": "dragonwilds-sync-release/v1",
   "version": "3.1.0",
-  "title": "V3",
+  "title": "Legacy V3 (Electron)",
   "date": "2026-08-28",
-  "status": "stable",
+  "status": "legacy-archive",
+  "superseded_by": "0.2.x (Tauri)",
   "source": "https://github.com/gh0sted5456-us/Dragonwilds-Sync-Web/blob/49b495c195b1f4d5e7ba48903f9adc01f7be7994/website/assets/release-changelog.json",
-  "summary": "The complete Dragonwilds Sync V3 release: World profiles, authenticated synchronization, public discovery, server operations, runtime management, recovery, Linux hosting boundaries, persistent window settings, handheld presentation, and reliability hardening.",
+  "summary": "Legacy archive of the retired Dragonwilds Sync V3 (Electron) release. Superseded by the current 0.2.x Tauri launcher (v0.2.32); public server directory features from V3 were retired in favor of direct IP, Join & Sync, and Local Share.",
   "highlights": [
     "World management — One launcher now manages Singleplayer, Co-Op, Connected, and Dedicated Worlds through durable profile-scoped state, save discovery, conversion, launch, and recovery workflows.",
     "Profile integrity — Connected World snapshots use their own namespace and cannot hydrate as phantom SinglePlayer Worlds; deletion and legacy migration remove only launcher-managed snapshots.",

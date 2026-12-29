@@ -4,7 +4,7 @@ This repository is the standalone public website for [Dragonwilds Sync](https://
 
 **Live site:** https://gh0sted5456-us.github.io/Dragonwilds-Sync-Web/
 
-The Guides page covers the experimental 0.2.0 launcher. Each topic has a stable link, including [local crash analysis](website/docs.html#crashes), [ZIP handoff](website/docs.html#ai) and [direct review](website/docs.html#openai). The reference library keeps the original guides accessible.
+The Guides page covers the current 0.2.x Tauri launcher (v0.2.32). Each topic has a stable link, including [local crash analysis](website/docs.html#crashes), [ZIP handoff](website/docs.html#ai) and [direct review](website/docs.html#openai). The reference library keeps earlier guides accessible.
 
 ## Updating guides
 
@@ -20,12 +20,12 @@ node --test scripts/release-resolution.test.cjs
 
 For a browser check, install Playwright, set `SITE_OFFLINE=1` and run `node scripts/browser-check.cjs`. Set `BROWSER_CHANNEL=msedge` to use Edge. The offline checks serve assembled files through Playwright and block outside requests.
 
-The application repository owns published releases. The Download page resolves those from GitHub. The V3 release record and legacy placards are bundled locally so the reference pages continue to build independently of changes to the application repository.
+The application repository owns published releases. The Download page resolves Windows Setup Installer, Windows Portable EXE, and Linux / Steam Deck AppImage assets from GitHub Releases. The legacy V3 Electron release record and placards are bundled locally so the reference pages continue to build independently of changes to the application repository.
 
 ## Publishing
 
 GitHub Pages deploys the contents of `website/` from this repository's `main` branch through `.github/workflows/pages.yml`.
 
-The deployment is intentionally static/read-only. Public World status is read from the sanitized Cloudflare directory API; GitHub Pages never receives server heartbeats, World passwords, or Remote Admin credentials.
+The deployment is intentionally static/read-only. The public Servers directory page (`servers.html` / `server-list.js`) has been retired—players connect directly via IP, Join & Sync, or Local Share.
 
 Application downloads remain in [Dragonwilds-Sync Releases](https://github.com/gh0sted5456-us/Dragonwilds-Sync/releases).
